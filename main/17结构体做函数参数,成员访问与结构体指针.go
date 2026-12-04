@@ -10,8 +10,8 @@ type Books struct {
 }
 
 func main() {
-	var Book1 Books /* 声明 Book1 为 Books 类型 */
-	var Book2 Books /* 声明 Book2 为 Books 类型 */
+	var Book1 Books
+	var Book2 Books
 	// 创建一个新的结构体
 	fmt.Println(Books{"Go 语言", "www.runoob.com", "Go 语言教程", 6495407})
 
