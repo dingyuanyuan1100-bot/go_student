@@ -1,0 +1,3 @@
+1.初始化go 的 mod 相当于 require
+  go mod init go_student
+2. 安装所需的包 go get 相当于 pip install
